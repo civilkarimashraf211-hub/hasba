@@ -1,0 +1,104 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة المهندس · Made by Eng. Karim's team</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0e1520;color:#e9f0f8;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;direction:rtl;line-height:1.75}
+  .wrap{max-width:620px;margin:0 auto;padding:28px 18px 40px}
+  .head{display:flex;align-items:center;gap:14px}
+  .logo{width:58px;height:58px;border-radius:16px;flex:0 0 auto;overflow:hidden;background:#17212e}
+  .logo img{width:100%;height:100%;display:block}
+  h1{font-size:26px;margin:0}
+  .sub{font-size:13px;color:#9aafc5;margin-top:4px}
+  .credit{font-size:12px;color:#7d93ab;margin-top:6px;direction:ltr;text-align:right}
+  .card{background:#17212e;border:1px solid #1f2c3d;border-radius:18px;padding:18px;margin-top:18px}
+  .btn{display:block;text-align:center;background:#e8a33d;color:#241705;text-decoration:none;font-weight:700;font-size:17px;padding:16px;border-radius:14px}
+  .btn:active{opacity:.85}
+  .ver{display:inline-block;background:rgba(232,163,61,.14);color:#e8a33d;font-size:12px;font-weight:700;padding:5px 11px;border-radius:20px}
+  h2{font-size:15px;color:#9aafc5;margin:0 0 8px;font-weight:600}
+  ul{margin:0;padding-right:18px}
+  li{font-size:13px;color:#c3d2e2;margin-bottom:6px}
+  ol{margin:0;padding-right:18px}
+  ol li{font-size:13px;color:#c3d2e2;margin-bottom:8px}
+  .note{font-size:11.5px;color:#7d93ab;margin-top:14px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;border-radius:20px;padding:2px 8px;margin-left:6px}
+  .t-k{background:rgba(37,208,166,.15);color:#25d0a6}
+  .t-a{background:rgba(232,163,61,.15);color:#e8a33d}
+  .t-r{background:rgba(232,90,90,.15);color:#e88a8a}
+  a{color:#e8a33d}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .item{background:#101a26;border:1px solid #1f2c3d;border-radius:12px;padding:10px 12px;font-size:12.5px;color:#c3d2e2}
+  .item b{display:block;color:#e9f0f8;font-size:13.5px;margin-bottom:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="logo"><img src="icon-512.png" alt="حاسبة المهندس"></div>
+    <div>
+      <h1>حاسبة المهندس</h1>
+      <div class="sub">حسابات الموقع والكميات للمهندس المدني — بدون نت</div>
+      <div class="credit">Made by Eng. Karim's team</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ver">الإصدار 1.0</div>
+    <div style="margin:14px 0 10px">
+      <a class="btn" href="hasba-1.0.apk">نزّل التطبيق (1.0)</a>
+    </div>
+    <div class="note">الحجم 66 كيلو بايت تقريبًا. شغال بدون نت وبدون أي حساب. اسم الملف فيه رقم الإصدار عشان متتلخبطش بينه وبين نسخة قديمة في التنزيلات.</div>
+  </div>
+
+  <div class="card">
+    <h2>إيه اللي جواه</h2>
+    <div class="grid">
+      <div class="item"><b>خرسانة</b>حجم + أسمنت ورمل وزلط ومياه</div>
+      <div class="item"><b>حديد</b>أوزان، أسياخ/طن، شبكة بلاطة، كانات</div>
+      <div class="item"><b>شدة خشبية</b>مساحة وألواح وعروق وعمدان</div>
+      <div class="item"><b>مباني وبلوك</b>عدد البلوك ومونة البناء</div>
+      <div class="item"><b>محارة وبياض</b>مونة وطرطشة</div>
+      <div class="item"><b>أرضيات ودهانات</b>بلاط وكراتين ودهان</div>
+      <div class="item"><b>حفر وردم</b>حجم ونقلات وردم</div>
+      <div class="item"><b>أحمال وأوزان</b>بلاطات وحوائط بالكيلو نيوتن</div>
+      <div class="item"><b>مراجع</b>الغطاء ونسب التسليح والسماكات</div>
+      <div class="item"><b>حصر</b>احفظ البنود واجمعها وشاركها</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>المصادر: كل رقم جنبه مصدره</h2>
+    <ul>
+      <li><span class="tag t-k">كود</span> قيمة من الكود المصري (تصميم وتنفيذ المنشآت الخرسانية ECP 203)، ومكتوب جنبها البند.</li>
+      <li><span class="tag t-a">عرف</span> عرف موقعي مصري شائع، ومش ملزم — زي 60Ø وصلة شد و40Ø وصلة ضغط.</li>
+      <li><span class="tag t-r">راجع</span> قيمة متحققة جزئيًا أو بتتغير بين إصدارات الكود — راجع نسخة مشروعك.</li>
+    </ul>
+    <div class="note">الإصدار الأساسي: ECP 203-2020 (التحديث الخامس). صدر بعده التحديث السادس 2025 وبيعدل بعض نسب التسليح.
+    التطبيق للتحقق السريع والحصر، مش بديل عن التصميم ولا عن اللوحات ولا عن نسخة الكود الرسمية.</div>
+  </div>
+
+  <div class="card">
+    <h2>إزاي تثبّت</h2>
+    <ol>
+      <li>اضغط «نزّل التطبيق» وافتح الملف من التنزيلات.</li>
+      <li>لو ظهر تحذير، اسمح بالتثبيت من المصدر ده (المتصفح أو الملفات) مرة واحدة.</li>
+      <li>بعد التثبيت، التطبيق بيقولك لو فيه نسخة جديدة من جوه نفسه.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>الجديد في 1.0</h2>
+    <ul>
+      <li>أول نسخة: عشر شاشات حسابات + مراجع الكود + حصر بيتجمع ويتشارك.</li>
+      <li>كل شاشة بتوريك المعادلة بالأرقام اللي انت دخّلتها، عشان تقدر تدافع عن الرقم قدام الاستشاري.</li>
+      <li>شغال بالكامل بدون نت — النت بيتستخدم بس للتحديث.</li>
+    </ul>
+  </div>
+
+  <div class="note">Made by Eng. Karim's team</div>
+</div>
+</body>
+</html>
